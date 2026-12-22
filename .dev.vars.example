@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local runs ("npx wrangler dev"). .dev.vars is gitignored.
+PIN=
+JOOBLE_KEY=
+ADZUNA_APP_ID=
+ADZUNA_APP_KEY=

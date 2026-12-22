@@ -1,0 +1,7 @@
+{
+  "name": "job-radar",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test/run.mjs", "deploy": "wrangler deploy", "build:pages": "node scripts/build-pages.mjs" },
+  "devDependencies": { "wrangler": "^4" }
+}
